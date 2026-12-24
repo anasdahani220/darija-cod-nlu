@@ -1,0 +1,3 @@
+{"tokens":["bghit","NV-101","noir","l","beni","mellal"],"tags":["O","B-PRODUCT","B-COLOR","O","B-CITY","I-CITY"],"intent":"order","source":"synthetic"}
+{"tokens":["wach","kayn","tawsil","l","agadir","?"],"tags":["O","O","O","O","B-CITY","O"],"intent":"delivery","source":"synthetic"}
+{"tokens":["chhal","taman","NV-101","w","wach","kayn","f","42","?"],"tags":["O","O","B-PRODUCT","O","O","O","O","B-SIZE","O"],"intent":"availability","two_intents":true,"source":"synthetic"}
